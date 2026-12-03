@@ -88,7 +88,7 @@ public class BankController {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Minimum amount cannot be negative");
         }
         model.addAttribute("min", min);
-        model.addAttribute("transactions", bank.largeTransfers(min));
+        model.addAttribute("transfers", bank.largeTransfers(min));
         return "large-transfers";
     }
 

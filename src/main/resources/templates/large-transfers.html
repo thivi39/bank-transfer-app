@@ -10,7 +10,6 @@
 
 <header class="topbar">
     <h1>Large Transfers</h1>
-    <p>Spring Boot &middot; JPQL @Query &middot; MySQL</p>
 </header>
 
 <main class="container">
@@ -94,7 +93,7 @@
                 <tbody>
                     <tr th:if="${#lists.isEmpty(transfers)}">
                         <td colspan="7" class="empty">
-                            No successful transfers found above
+                            No transfers found above
                             LKR
                             <span th:text="${#numbers.formatDecimal(min, 1, 'COMMA', 2, 'POINT')}">
                                 10,000.00
